@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "709957603300",
+    "project_id": "dosebuddy-5288d",
+    "storage_bucket": "dosebuddy-5288d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:709957603300:android:da7e4ced4b623ad30081f1",
+        "android_client_info": {
+          "package_name": "com.dosebuddy.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsJFNSfupOY_qB0AldynffiKCwTv7cE_U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
